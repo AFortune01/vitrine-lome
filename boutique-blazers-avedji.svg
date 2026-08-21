@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#2B1B36"/>
+  <rect width="400" height="300" fill="url(#gb)"/>
+  <defs>
+    <linearGradient id="gb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3A2748"/>
+      <stop offset="100%" style="stop-color:#1E1226"/>
+    </linearGradient>
+  </defs>
+  <rect x="160" y="80" width="80" height="80" rx="16" fill="#F2A93B" opacity="0.15"/>
+  <text x="200" y="132" font-family="serif" font-size="40" text-anchor="middle" fill="#F2A93B">🏪</text>
+  <text x="200" y="195" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#FBF6EF" font-weight="600">Blazers Avedji</text>
+  <text x="200" y="220" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#F2A93B">Vitrine Lomé</text>
+</svg>

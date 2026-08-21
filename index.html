@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vitrine Lomé — L'annuaire des boutiques de Lomé</title>
+<meta name="description" content="Trouvez et contactez les meilleures boutiques de Lomé par WhatsApp : mode, alimentation, électronique, beauté et plus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --aubergine-950: #1E1226;
+  --aubergine-800: #2B1B36;
+  --aubergine-700: #3A2748;
+  --marigot-500: #F2A93B;
+  --marigot-400: #F5BC5F;
+  --corail-500: #E8546B;
+  --corail-600: #D63F58;
+  --creme-100: #FBF6EF;
+  --creme-200: #F0E6D6;
+  --texte-doux: #C9B9D6;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Work Sans", -apple-system, sans-serif;
+  --radius: 14px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--aubergine-950);
+  color: var(--creme-100);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+header.site-header { background: var(--aubergine-800); border-bottom: 1px solid rgba(242,169,59,0.2); position: sticky; top: 0; z-index: 50; }
+.nav-wrap { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; }
+.logo { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; letter-spacing: -0.01em; }
+.logo span { color: var(--marigot-500); }
+.nav-links { display: flex; gap: 24px; font-size: 0.95rem; }
+.nav-links a:hover { color: var(--marigot-400); }
+.btn-cta { background: var(--corail-500); color: var(--creme-100); padding: 10px 20px; border-radius: 30px; font-weight: 600; font-size: 0.9rem; transition: background 0.2s ease; display: inline-block; }
+.btn-cta:hover { background: var(--corail-600); }
+.hero { padding: 72px 0 40px; text-align: center; }
+.hero h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 600; max-width: 720px; margin: 0 auto 18px; line-height: 1.15; }
+.hero h1 em { color: var(--marigot-500); font-style: normal; }
+.hero p.sub { color: var(--texte-doux); max-width: 520px; margin: 0 auto 32px; font-size: 1.05rem; }
+.search-bar { max-width: 480px; margin: 0 auto; display: flex; gap: 8px; }
+.search-bar input { flex: 1; padding: 13px 16px; border-radius: 30px; border: 1px solid rgba(242,169,59,0.3); background: var(--aubergine-800); color: var(--creme-100); font-size: 0.95rem; }
+.search-bar input::placeholder { color: var(--texte-doux); }
+.search-bar button { background: var(--marigot-500); color: var(--aubergine-950); border: none; border-radius: 30px; padding: 0 22px; font-weight: 700; cursor: pointer; }
+.ticker-wrap { overflow: hidden; border-top: 1px solid rgba(242,169,59,0.15); border-bottom: 1px solid rgba(242,169,59,0.15); padding: 14px 0; margin-top: 48px; background: var(--aubergine-800); }
+.ticker { display: flex; gap: 40px; white-space: nowrap; animation: scroll-ticker 28s linear infinite; width: max-content; }
+.ticker span { font-size: 0.9rem; color: var(--texte-doux); letter-spacing: 0.02em; }
+.ticker span strong { color: var(--marigot-400); }
+@keyframes scroll-ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ticker { animation: none; } }
+.section { padding: 56px 0; }
+.section-title { font-family: var(--font-display); font-size: 1.8rem; margin-bottom: 28px; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
+.cat-card { background: var(--aubergine-800); border: 1px solid transparent; border-radius: var(--radius); padding: 22px 18px; text-align: center; transition: border-color 0.2s ease, transform 0.2s ease; display: block; }
+.cat-card:hover { border-color: var(--marigot-500); transform: translateY(-3px); }
+.cat-card .icone { font-size: 1.8rem; margin-bottom: 10px; }
+.cat-card .nom { font-weight: 600; font-size: 0.95rem; }
+.bout-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.bout-card { background: var(--aubergine-800); border-radius: var(--radius); overflow: hidden; position: relative; border: 1px solid rgba(242,169,59,0.12); transition: transform 0.2s ease; }
+.bout-card:hover { transform: translateY(-4px); }
+.bout-card .img-wrap { aspect-ratio: 4/3; background: linear-gradient(135deg, var(--aubergine-700), var(--aubergine-800)); display: flex; align-items: center; justify-content: center; color: var(--texte-doux); font-size: 0.85rem; }
+.badge-premium { position: absolute; top: 12px; left: 12px; background: var(--marigot-500); color: var(--aubergine-950); font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 20px; z-index: 2; }
+.bout-card .contenu { padding: 18px; }
+.bout-card h3 { font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 6px; }
+.bout-card .quartier { color: var(--texte-doux); font-size: 0.85rem; margin-bottom: 10px; }
+.bout-card .desc { font-size: 0.9rem; color: var(--creme-200); margin-bottom: 10px; }
+.bout-card .numero { font-size: 0.9rem; color: var(--marigot-400); font-weight: 600; margin-bottom: 12px; letter-spacing: 0.02em; }
+.btn-whatsapp { display: inline-flex; align-items: center; gap: 6px; background: #25D366; color: #0b1a10; font-weight: 700; font-size: 0.85rem; padding: 9px 16px; border-radius: 30px; }
+footer { background: var(--aubergine-800); border-top: 1px solid rgba(242,169,59,0.15); padding: 36px 0; margin-top: 60px; text-align: center; color: var(--texte-doux); font-size: 0.85rem; }
+footer a { color: var(--marigot-400); }
+@media (max-width: 640px) {
+  .nav-links { display: none; }
+  .hero { padding: 48px 0 32px; }
+  .search-bar { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="index.html">Vitrine <span>Lomé</span></a>
+    <nav class="nav-links">
+      <a href="#categories">Catégories</a>
+      <a href="inscrire.html">Inscrire ma boutique</a>
+    </nav>
+    <a class="btn-cta" href="inscrire.html">Inscrire ma boutique</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Le marché de Lomé, <em>visible</em> par tout le monde.</h1>
+    <p class="sub">Trouve une boutique près de chez toi, ou fais découvrir la tienne à toute la ville — et au-delà.</p>
+    <form class="search-bar" id="search-form">
+      <input type="text" id="search-input" placeholder="Chercher une boutique, un produit...">
+      <button type="submit">Chercher</button>
+    </form>
+  </div>
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span><strong>Mode</strong> · Friperie · Tenues de soirée</span>
+      <span><strong>Alimentation</strong> · Produits vivriers · Épices</span>
+      <span><strong>Électronique</strong> · Téléphones · Réparation</span>
+      <span><strong>Beauté</strong> · Coiffure · Soins</span>
+      <span><strong>Maison</strong> · Déco · Ameublement</span>
+      <span><strong>Mode</strong> · Friperie · Tenues de soirée</span>
+      <span><strong>Alimentation</strong> · Produits vivriers · Épices</span>
+      <span><strong>Électronique</strong> · Téléphones · Réparation</span>
+      <span><strong>Beauté</strong> · Coiffure · Soins</span>
+      <span><strong>Maison</strong> · Déco · Ameublement</span>
+    </div>
+  </div>
+</section>
+
+<section class="section container" id="categories">
+  <h2 class="section-title">Catégories</h2>
+  <div class="cat-grid" id="cat-grid"></div>
+</section>
+
+<section class="section container">
+  <h2 class="section-title">Boutiques en vedette</h2>
+  <div class="bout-grid" id="bout-grid-vedette"></div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Vitrine Lomé — créé par Fortuné · <a href="inscrire.html">Inscrire ma boutique</a></p>
+  </div>
+</footer>
+
+<script>
+const CATEGORIES = [
+  { id: "mode", nom: "Mode & Friperie", icone: "👗" },
+  { id: "alimentation", nom: "Alimentation", icone: "🍲" },
+  { id: "electronique", nom: "Électronique", icone: "📱" },
+  { id: "beaute", nom: "Beauté & Coiffure", icone: "💇🏾‍♀️" },
+  { id: "maison", nom: "Maison & Déco", icone: "🛋️" },
+  { id: "services", nom: "Services", icone: "🛠️" },
+];
+
+const BOUTIQUES = [
+  { id: "fafali-store", image: "./fafali-store.svg", nom: "Fafali Store", categorie: "mode", premium: true, description: "Friperie spécialisée en vêtements tendance homme et femme : articles en lin, t-shirts et polos coton 100%, casquettes de marque.", quartier: "Agbavi, Lomé", horaires: "Lun–Sam, 8h–19h", whatsapp: "22892239823" },
+  { id: "general-business", image: "./general-business.svg", nom: "General Business", categorie: "mode", premium: false, description: "Friperie tout fourni : jupes, tops, jeans, bobs et plus. Vêtements tendance à petits prix.", quartier: "Kégué, près de la station Somayaf, Lomé", horaires: "Lun–Sam, 8h–19h", whatsapp: "22892041507" },
+  { id: "so-chic-ariane", image: "./so-chic-ariane.svg", nom: "So Chic Ariane Fashion", categorie: "mode", premium: true, description: "Vente de chaussures, vêtements et accessoires chics. Spécialiste des petites tailles (XS–M). Livraison nationale et internationale.", quartier: "Lomé", horaires: "Lun–Sam, 9h–19h", whatsapp: "22891366229" },
+  { id: "frip-shop-togo", image: "./frip-shop-togo.svg", nom: "Frip Shop Togo", categorie: "mode", premium: false, description: "Commerce de friperie avec une large sélection de vêtements pour tous les goûts et tailles.", quartier: "Lomé", horaires: "Lun–Sam, 8h–18h", whatsapp: "22898564625" },
+  { id: "boutique-blazers-avedji", image: "./boutique-blazers-avedji.svg", nom: "Blazers & Costumes Avedji", categorie: "mode", premium: false, description: "Spécialiste des costumes et blazers pour hommes. Large choix de coupes classiques et modernes.", quartier: "Avedji, en face de l'église presbytérienne, Lomé", horaires: "Lun–Sam, 9h–19h", whatsapp: "22891976460" },
+  { id: "laklinik-barber", image: "./laklinik-barber.svg", nom: "La'Klinik Barber Shop", categorie: "beaute", premium: true, description: "Barbershop de référence : coupes dégradées, styles afro, soin de barbe, teinture et traitements capillaires.", quartier: "Djidjolé, Lomé", horaires: "Tous les jours", whatsapp: "22890622221" },
+  { id: "the-hair-corner", image: "./the-hair-corner.svg", nom: "The Hair Corner", categorie: "beaute", premium: false, description: "Salon spécialisé coiffures naturelles et nappy : soins vapeur, brushings, tresses, tissages.", quartier: "Avenue de la Paix, en face de Moov Africa, Lomé", horaires: "Mar–Sam, 8h–18h", whatsapp: "22892582520" },
+  { id: "abiba-coiffure", image: "./abiba-coiffure.svg", nom: "Abiba Coiffure", categorie: "beaute", premium: false, description: "Salon pour hommes et femmes, ouvert depuis 2010. Coiffures africaines, soins capillaires haut de gamme.", quartier: "Carrefour Novissi, Lomé", horaires: "Lun–Dim, horaires flexibles", whatsapp: "22890000000" },
+  { id: "le-philipat", image: "./le-philipat.svg", nom: "Le Philipat", categorie: "alimentation", premium: false, description: "Restaurant et service traiteur : cuisine italienne et française, buffets, cocktails et réceptions sur commande.", quartier: "Rue de l'Ogou, face au Lycée Français, Nyékonakpoè, Lomé", horaires: "Lun–Sam, 12h–22h", whatsapp: "22890040642" },
+  { id: "resto-chez-dayovo", image: "./resto-chez-dayovo.svg", nom: "Bar Resto Chez Dayovo", categorie: "alimentation", premium: false, description: "Restaurant et service traiteur pour vos événements : mariages, anniversaires, cérémonies. Plats locaux et internationaux.", quartier: "Boulevard Félix Houphouët-Boigny, Lomé", horaires: "Tous les jours, 7h–22h", whatsapp: "22892235598" },
+  { id: "phone-accessories-house", image: "./phone-accessories-house.svg", nom: "Phone Accessories House", categorie: "electronique", premium: false, description: "Vente de téléphones, tablettes et accessoires électroniques, en gros et au détail. Conseils personnalisés selon vos besoins.", quartier: "Avenue Maman N'Danida, Lomé", horaires: "Ouvert tous les jours", whatsapp: "22891222991" },
+  { id: "meuble-made-in-togo", image: "./meuble-made-in-togo.svg", nom: "Meuble Made in Togo", categorie: "maison", premium: false, description: "Fabrication et vente de meubles artisanaux togolais : salons, chambres, mobilier sur mesure en bois local.", quartier: "Lomé", horaires: "Lun–Sam, 8h–18h", whatsapp: "22892974153" },
+  { id: "meuble-togo", image: "./meuble-togo.svg", nom: "Meuble Togo", categorie: "maison", premium: false, description: "Vente de meubles et accompagnement immobilier. Livraison à domicile pour particuliers et entreprises.", quartier: "Lomé", horaires: "Lun–Sam, 8h–18h", whatsapp: "22892515608" },
+];
+
+function creerLienWhatsapp(numero, nomBoutique) {
+  const message = encodeURIComponent(`Bonjour, je vous contacte via Vitrine Lomé au sujet de "${nomBoutique}".`);
+  return `https://wa.me/${numero}?text=${message}`;
+}
+
+function formaterNumero(numero) {
+  const local = numero.replace(/^228/, "");
+  const groupes = local.match(/.{1,2}/g) || [];
+  return `+228 ${groupes.join(" ")}`;
+}
+
+function creerCarteBoutique(b) {
+  const badge = b.premium ? `<span class="badge-premium">⭐ En avant</span>` : "";
+  return `<div class="bout-card">${badge}<a href="boutique.html?id=${b.id}"><div class="img-wrap"><img src="${b.image}" alt="${b.nom}" style="width:100%;height:100%;object-fit:cover;"></div></a><div class="contenu"><h3><a href="boutique.html?id=${b.id}">${b.nom}</a></h3><div class="quartier">${b.quartier}</div><p class="desc">${b.description}</p><p class="numero">${formaterNumero(b.whatsapp)}</p><a class="btn-whatsapp" href="${creerLienWhatsapp(b.whatsapp, b.nom)}" target="_blank" rel="noopener">📞 WhatsApp</a></div></div>`;
+}
+
+function creerCarteCategorie(c) {
+  return `<a class="cat-card" href="categorie.html?id=${c.id}"><div class="icone">${c.icone}</div><div class="nom">${c.nom}</div></a>`;
+}
+
+function trierPremiumDabord(liste) {
+  return [...liste].sort((a, b) => (b.premium === true) - (a.premium === true));
+}
+
+window.addEventListener("load", () => {
+  const catGrid = document.getElementById("cat-grid");
+  if (catGrid) catGrid.innerHTML = CATEGORIES.map(creerCarteCategorie).join("");
+  
+  const boutGrid = document.getElementById("bout-grid-vedette");
+  if (boutGrid) {
+    const vedettes = trierPremiumDabord(BOUTIQUES).slice(0, 6);
+    boutGrid.innerHTML = vedettes.map(creerCarteBoutique).join("");
+  }
+
+  const form = document.getElementById("search-form");
+  if (form) {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const q = document.getElementById("search-input").value.trim();
+      if (q) window.location.href = `categorie.html?q=${encodeURIComponent(q)}`;
+    });
+  }
+});
+</script>
+
+</body>
+</html>
