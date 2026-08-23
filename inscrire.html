@@ -3,8 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1E1226">
+<link rel="apple-touch-icon" href="favicon.png">
 <title>Inscrire ma boutique — Vitrine Lomé</title>
 <meta name="description" content="Inscrivez votre boutique sur Vitrine Lomé dès 1 500 FCFA/mois. Devenez visible par tous les habitants de Lomé, contact WhatsApp direct.">
+<meta property="og:title" content="Vitrine Lomé — Inscrivez votre boutique">
+<meta property="og:description" content="Devenez visible par tous les habitants de Lomé dès 1 500 FCFA/mois.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://vitrine-lome.pages.dev/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -62,7 +70,49 @@
   </div>
 </section>
 
-<section class="section container" style="text-align: center;">
+<section class="section container">
+  <h2 class="section-title">Moyens de paiement</h2>
+  <div class="prix-grid">
+    <div class="prix-card">
+      <h3>📱 Flooz</h3>
+      <p style="font-size: 1.3rem; font-weight: 700; color: var(--marigot-500, #F2A93B); margin-top: 8px;">+228 78 47 20 46</p>
+    </div>
+    <div class="prix-card">
+      <h3>📱 T-Money</h3>
+      <p style="font-size: 1.3rem; font-weight: 700; color: var(--marigot-500, #F2A93B); margin-top: 8px;">+228 71 01 66 71</p>
+    </div>
+  </div>
+  <p style="color: var(--creme-200, #F0E6D6); margin-top: 16px; font-size: 0.9rem;">Après le paiement, envoie-moi une capture d'écran sur WhatsApp pour confirmer, je mets ta fiche à jour dans la journée.</p>
+</section>
+
+<section class="section container">
+  <h2 class="section-title">Questions fréquentes</h2>
+  <div style="max-width: 640px;">
+    <div style="margin-bottom: 20px;">
+      <p style="font-weight: 700; margin-bottom: 6px;">Je peux arrêter quand je veux ?</p>
+      <p style="color: var(--creme-200, #F0E6D6); font-size: 0.95rem;">Oui. C'est un abonnement mensuel, sans engagement. Si tu ne renouvelles pas, ta fiche reste visible jusqu'à la fin du mois payé.</p>
+    </div>
+    <div style="margin-bottom: 20px;">
+      <p style="font-weight: 700; margin-bottom: 6px;">Je peux changer mes photos ou infos plus tard ?</p>
+      <p style="color: var(--creme-200, #F0E6D6); font-size: 0.95rem;">Oui, à tout moment. Envoie-moi les nouvelles infos sur WhatsApp, je mets à jour ta fiche gratuitement.</p>
+    </div>
+    <div style="margin-bottom: 20px;">
+      <p style="font-weight: 700; margin-bottom: 6px;">Comment je sais que ça marche vraiment ?</p>
+      <p style="color: var(--creme-200, #F0E6D6); font-size: 0.95rem;">Le site est encore jeune, je construis son audience activement. Je partage les chiffres de visites avec chaque boutique inscrite, en toute transparence.</p>
+    </div>
+    <div style="margin-bottom: 20px;">
+      <p style="font-weight: 700; margin-bottom: 6px;">Pourquoi passer par Vitrine Lomé plutôt que juste Facebook ?</p>
+      <p style="color: var(--creme-200, #F0E6D6); font-size: 0.95rem;">Un site dédié te donne un lien propre à partager, une fiche claire pour tes clients, et une meilleure visibilité sur Google — en plus de tes réseaux sociaux, pas à leur place.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section container">
+  <h2 class="section-title">Qui suis-je ?</h2>
+  <p style="max-width: 640px; color: var(--creme-200, #F0E6D6); line-height: 1.7;">
+    Je m'appelle Fortuné, entrepreneur basé à Lomé. J'ai créé Vitrine Lomé pour aider les commerces d'ici à être visibles en ligne, simplement, sans avoir besoin de créer un site ou de savoir coder. Je gère chaque fiche moi-même, à la main, et je réponds directement sur WhatsApp.
+  </p>
+</section>
   <h2 class="section-title" style="justify-content:center;">Prête à démarrer ?</h2>
   <a class="btn-cta" style="font-size: 1rem; padding: 14px 28px;" href="https://wa.me/22871016671?text=Bonjour%2C%20je%20veux%20inscrire%20ma%20boutique%20sur%20Vitrine%20Lom%C3%A9." target="_blank" rel="noopener">
     📞 Contacter sur WhatsApp
@@ -75,5 +125,10 @@
   </div>
 </footer>
 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
+}
+</script>
 </body>
 </html>

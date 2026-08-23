@@ -3,8 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1E1226">
+<link rel="apple-touch-icon" href="favicon.png">
 <title>Fiche boutique — Vitrine Lomé</title>
 <meta name="description" content="Découvrez cette boutique de Lomé sur Vitrine Lomé : produits, horaires, localisation et contact WhatsApp direct.">
+<meta property="og:title" content="Vitrine Lomé — Découvrez cette boutique">
+<meta property="og:description" content="Produits, horaires, localisation et contact WhatsApp direct.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://vitrine-lome.pages.dev/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -32,6 +40,10 @@
 </footer>
 
 
-<script src="main.js"></script>
+<script src="main.js">
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
+}
+</script>
 </body>
 </html>

@@ -3,6 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1E1226">
+<link rel="apple-touch-icon" href="favicon.png">
 <title>Vitrine Lomé — L'annuaire des boutiques de Lomé</title>
 <meta name="description" content="Trouvez et contactez les meilleures boutiques de Lomé par WhatsApp : mode, alimentation, électronique, beauté et plus.">
 <meta property="og:title" content="Vitrine Lomé — L'annuaire des boutiques de Lomé">
@@ -211,6 +215,10 @@ window.addEventListener("load", () => {
     });
   }
 });
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
+}
 </script>
 
 </body>

@@ -127,7 +127,11 @@ function initFicheBoutique() {
   if (!container) return;
 
   if (!b) {
-    container.innerHTML = `<p>Boutique introuvable.</p>`;
+    container.innerHTML = `
+      <div style="text-align:center; padding: 40px 0;">
+        <p style="font-size: 1.2rem; margin-bottom: 20px;">Cette boutique est introuvable, ou le lien est incomplet.</p>
+        <a class="btn-cta" href="index.html">← Retour à l'accueil</a>
+      </div>`;
     return;
   }
 
