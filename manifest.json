@@ -3,16 +3,29 @@
   "short_name": "Vitrine Lomé",
   "description": "Trouvez et contactez les boutiques de Lomé par WhatsApp.",
   "start_url": "/index.html",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#1E1226",
   "theme_color": "#1E1226",
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "favicon.png",
-      "sizes": "256x256",
+      "src": "icon-192.png",
+      "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

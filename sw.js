@@ -3,7 +3,9 @@ const URLS_TO_CACHE = [
   "/index.html",
   "/style.css",
   "/main.js",
-  "/favicon.png"
+  "/favicon.png",
+  "/icon-192.png",
+  "/icon-512.png"
 ];
 
 self.addEventListener("install", (event) => {
