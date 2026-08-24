@@ -1,8 +1,9 @@
 // Version du cache — change ce numéro à chaque mise à jour importante du site
 // pour forcer les téléphones à récupérer la nouvelle version.
-const CACHE_NAME = "vitrine-lome-v3";
+const CACHE_NAME = "vitrine-lome-v4";
 
 const URLS_TO_CACHE = [
+  "/",
   "/index.html",
   "/style.css",
   "/main.js",
@@ -12,8 +13,6 @@ const URLS_TO_CACHE = [
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      // On met chaque fichier en cache individuellement.
-      // Si un seul fichier échoue, ça ne bloque plus tout le service worker.
       return Promise.all(
         URLS_TO_CACHE.map((url) =>
           cache.add(url).catch((err) => {
@@ -35,21 +34,33 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
+// Stratégie RÉSEAU D'ABORD : on essaie toujours d'aller chercher la version
+// la plus récente en ligne. Si ça échoue (vraiment hors ligne), on sert
+// la copie en cache en secours. Ça évite de rester bloqué sur une ancienne
+// version du site après une mise à jour.
 self.addEventListener("fetch", (event) => {
-  // On ignore tout ce qui n'est pas une simple requête GET (évite les erreurs sur les appels externes)
   if (event.request.method !== "GET") return;
+  if (!event.request.url.startsWith(self.location.origin)) return;
 
   event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      if (cachedResponse) return cachedResponse;
-      // Toujours essayer le réseau. Si ça échoue aussi, on laisse l'erreur naturelle du navigateur
-      // s'afficher plutôt qu'une erreur silencieuse du service worker.
-      return fetch(event.request).catch(() => {
-        return new Response("Connexion indisponible. Vérifie ta connexion internet.", {
-          status: 503,
-          headers: { "Content-Type": "text/plain; charset=utf-8" }
+    fetch(event.request)
+      .then((networkResponse) => {
+        const responseClone = networkResponse.clone();
+        caches.open(CACHE_NAME).then((cache) => {
+          cache.put(event.request, responseClone).catch(() => {});
         });
-      });
-    })
+        return networkResponse;
+      })
+      .catch(() => {
+        return caches.match(event.request).then((cachedResponse) => {
+          return (
+            cachedResponse ||
+            new Response("Connexion indisponible. Vérifie ta connexion internet.", {
+              status: 503,
+              headers: { "Content-Type": "text/plain; charset=utf-8" },
+            })
+          );
+        });
+      })
   );
 });

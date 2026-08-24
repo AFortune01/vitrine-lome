@@ -2,7 +2,7 @@
   "name": "Vitrine Lomé — Annuaire des boutiques de Lomé",
   "short_name": "Vitrine Lomé",
   "description": "Trouvez et contactez les boutiques de Lomé par WhatsApp.",
-  "start_url": "/index.html",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#1E1226",
