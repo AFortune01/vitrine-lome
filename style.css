@@ -251,12 +251,106 @@ header.site-header {
 .cat-card .icone { font-size: 1.8rem; margin-bottom: 10px; }
 .cat-card .nom { font-weight: 600; font-size: 0.95rem; }
 
-/* ===== Boutiques grid ===== */
+/* ===== Cartes boutique — style liste app mobile ===== */
 .bout-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 20px;
 }
+
+.bout-card-list {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(30, 15, 45, 0.35);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(157,78,221,0.22);
+  border-radius: 16px;
+  padding: 10px;
+  box-shadow: 0 0 14px rgba(157,78,221,0.08);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+}
+.bout-card-list:hover, .bout-card-list:active {
+  border-color: var(--neon-magenta, #ff2e9a);
+  box-shadow: 0 0 20px rgba(255,46,154,0.20);
+  transform: translateY(-2px);
+}
+.bout-card-list .thumb-wrap {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.bout-card-list .thumb-wrap img { width: 100%; height: 100%; object-fit: cover; }
+.badge-premium-list {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: var(--marigot-500);
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  box-shadow: 0 0 8px rgba(242,169,59,0.6);
+}
+.bout-card-list .info { flex: 1; min-width: 0; }
+.bout-card-list h3 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--creme-100);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.bout-card-list .meta {
+  font-size: 0.82rem;
+  color: var(--texte-doux);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
+}
+.bout-card-list .chevron {
+  font-size: 1.5rem;
+  color: var(--texte-doux);
+  flex-shrink: 0;
+}
+
+/* ===== Barre de navigation basse (mobile, façon app) ===== */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0 calc(10px + env(safe-area-inset-bottom));
+  background: rgba(18, 10, 26, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid rgba(157,78,221,0.25);
+}
+.bottom-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.7rem;
+  color: var(--texte-doux);
+  padding: 4px 10px;
+}
+.bottom-nav a .icone-nav { font-size: 1.3rem; }
+.bottom-nav a.actif { color: var(--neon-magenta, #ff2e9a); }
+body { padding-bottom: 78px; }
 
 .bout-card {
   background: rgba(30, 15, 45, 0.25);
