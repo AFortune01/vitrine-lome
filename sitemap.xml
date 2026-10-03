@@ -2,81 +2,133 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vitrine-lome.pages.dev/</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/categorie.html</loc>
+    <loc>https://vitrine-lome.pages.dev/categorie-mode</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/inscrire.html</loc>
+    <loc>https://vitrine-lome.pages.dev/categorie-alimentation</loc>
+    <lastmod>2026-10-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vitrine-lome.pages.dev/categorie-electronique</loc>
+    <lastmod>2026-10-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vitrine-lome.pages.dev/categorie-beaute</loc>
+    <lastmod>2026-10-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vitrine-lome.pages.dev/categorie-maison</loc>
+    <lastmod>2026-10-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vitrine-lome.pages.dev/categorie-services</loc>
+    <lastmod>2026-10-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vitrine-lome.pages.dev/fafali-store</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=fafali-store</loc>
+    <loc>https://vitrine-lome.pages.dev/general-business</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=general-business</loc>
+    <loc>https://vitrine-lome.pages.dev/so-chic-ariane</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=so-chic-ariane</loc>
+    <loc>https://vitrine-lome.pages.dev/frip-shop-togo</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=frip-shop-togo</loc>
+    <loc>https://vitrine-lome.pages.dev/boutique-blazers-avedji</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=boutique-blazers-avedji</loc>
+    <loc>https://vitrine-lome.pages.dev/laklinik-barber</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=laklinik-barber</loc>
+    <loc>https://vitrine-lome.pages.dev/the-hair-corner</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=the-hair-corner</loc>
+    <loc>https://vitrine-lome.pages.dev/abiba-coiffure</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=abiba-coiffure</loc>
+    <loc>https://vitrine-lome.pages.dev/le-philipat</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=le-philipat</loc>
+    <loc>https://vitrine-lome.pages.dev/resto-chez-dayovo</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=resto-chez-dayovo</loc>
+    <loc>https://vitrine-lome.pages.dev/phone-accessories-house</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=phone-accessories-house</loc>
+    <loc>https://vitrine-lome.pages.dev/meuble-made-in-togo</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=meuble-made-in-togo</loc>
+    <loc>https://vitrine-lome.pages.dev/meuble-togo</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitrine-lome.pages.dev/boutique.html?id=meuble-togo</loc>
+    <loc>https://vitrine-lome.pages.dev/electricien-adidogome</loc>
+    <lastmod>2026-10-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://vitrine-lome.pages.dev/inscrire</loc>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

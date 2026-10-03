@@ -14,6 +14,10 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vitrine-lome.pages.dev/">
 <meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Vitrine Lomé">
+<meta property="og:image" content="https://vitrine-lome.pages.dev/logo.png">
+<link rel="canonical" href="https://vitrine-lome.pages.dev/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Vitrine Lomé","url":"https://vitrine-lome.pages.dev/","inLanguage":"fr"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -144,6 +148,16 @@ footer a { color: var(--marigot-400); }
   .hero { padding: 48px 0 32px; }
   .search-bar { flex-direction: column; }
 }
+
+/* SEO : fil d'Ariane et listes de liens */
+.fil-ariane { font-size: 0.85rem; color: var(--texte-doux); margin-bottom: 18px; }
+.fil-ariane a { color: var(--texte-doux); text-decoration: underline; }
+.liens-seo { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.liens-seo a { color: var(--creme-200); text-decoration: underline; text-decoration-color: rgba(157,78,221,0.6); }
+.seo-cats { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.seo-cats h3 { font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 10px; }
+.seo-cats h3 a { color: var(--creme-100); text-decoration: none; }
+.seo-cats .liens-seo { flex-direction: column; gap: 6px; }
 </style>
 </head>
 <body>
@@ -195,6 +209,18 @@ footer a { color: var(--marigot-400); }
   <div class="bout-grid" id="bout-grid-vedette"></div>
 </section>
 
+<section class="section container" id="toutes-les-boutiques">
+  <h2 class="section-title">Toutes les boutiques de Lomé</h2>
+  <div class="seo-cats">
+    <div><h3><a href="/categorie-mode">👗 Mode &amp; Friperie</a></h3><ul class="liens-seo"><li><a href="/fafali-store">Fafali Store</a></li><li><a href="/general-business">General Business</a></li><li><a href="/so-chic-ariane">So Chic Ariane Fashion</a></li><li><a href="/frip-shop-togo">Frip Shop Togo</a></li><li><a href="/boutique-blazers-avedji">Blazers &amp; Costumes Avedji</a></li></ul></div>
+    <div><h3><a href="/categorie-alimentation">🍲 Alimentation</a></h3><ul class="liens-seo"><li><a href="/le-philipat">Le Philipat</a></li><li><a href="/resto-chez-dayovo">Bar Resto Chez Dayovo</a></li></ul></div>
+    <div><h3><a href="/categorie-electronique">📱 Électronique</a></h3><ul class="liens-seo"><li><a href="/phone-accessories-house">Phone Accessories House</a></li></ul></div>
+    <div><h3><a href="/categorie-beaute">✂️ Beauté &amp; Coiffure</a></h3><ul class="liens-seo"><li><a href="/laklinik-barber">La&#x27;Klinik Barber Shop</a></li><li><a href="/the-hair-corner">The Hair Corner</a></li><li><a href="/abiba-coiffure">Abiba Coiffure</a></li></ul></div>
+    <div><h3><a href="/categorie-maison">🛋️ Maison &amp; Déco</a></h3><ul class="liens-seo"><li><a href="/meuble-made-in-togo">Meuble Made in Togo</a></li><li><a href="/meuble-togo">Meuble Togo</a></li></ul></div>
+    <div><h3><a href="/categorie-services">🛠️ Services</a></h3><ul class="liens-seo"><li><a href="/electricien-adidogome">Électricien Adidogomé</a></li></ul></div>
+  </div>
+</section>
+
 <footer>
   <div class="container">
     <p>Vitrine Lomé — créé par Fortuné · <a href="inscrire.html">Inscrire ma boutique</a></p>
@@ -241,11 +267,11 @@ function formaterNumero(numero) {
 
 function creerCarteBoutique(b) {
   const badge = b.premium ? `<span class="badge-premium">⭐ En avant</span>` : "";
-  return `<div class="bout-card">${badge}<a href="boutique.html?id=${b.id}"><div class="img-wrap"><img src="${b.image}" alt="${b.nom}" style="width:100%;height:100%;object-fit:cover;"></div></a><div class="contenu"><h3><a href="boutique.html?id=${b.id}">${b.nom}</a></h3><div class="quartier">${b.quartier}</div><p class="desc">${b.description}</p><p class="numero">${formaterNumero(b.whatsapp)}</p><a class="btn-whatsapp" href="${creerLienWhatsapp(b.whatsapp, b.nom)}" target="_blank" rel="noopener">📞 WhatsApp</a></div></div>`;
+  return `<div class="bout-card">${badge}<a href="/${b.id}"><div class="img-wrap"><img src="${b.image}" alt="${b.nom}" style="width:100%;height:100%;object-fit:cover;"></div></a><div class="contenu"><h3><a href="/${b.id}">${b.nom}</a></h3><div class="quartier">${b.quartier}</div><p class="desc">${b.description}</p><p class="numero">${formaterNumero(b.whatsapp)}</p><a class="btn-whatsapp" href="${creerLienWhatsapp(b.whatsapp, b.nom)}" target="_blank" rel="noopener">📞 WhatsApp</a></div></div>`;
 }
 
 function creerCarteCategorie(c) {
-  return `<a class="cat-card" href="categorie.html?id=${c.id}"><div class="icone">${c.icone}</div><div class="nom">${c.nom}</div></a>`;
+  return `<a class="cat-card" href="/categorie-${c.id}"><div class="icone">${c.icone}</div><div class="nom">${c.nom}</div></a>`;
 }
 
 function trierPremiumDabord(liste) {
@@ -276,5 +302,6 @@ if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
 }
 </script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cfaf4b1f6f314dc6a6c0ede752c19739"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -1,6 +1,6 @@
 // Version du cache — change ce numéro à chaque mise à jour importante du site
 // pour forcer les téléphones à récupérer la nouvelle version.
-const CACHE_NAME = "vitrine-lome-v4";
+const CACHE_NAME = "vitrine-lome-v5";
 
 const URLS_TO_CACHE = [
   "/",

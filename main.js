@@ -47,11 +47,11 @@ function creerCarteBoutique(b) {
   return `
     <div class="bout-card">
       ${badge}
-      <a href="boutique.html?id=${b.id}">
+      <a href="/${b.id}">
         <div class="img-wrap"><img src="${b.image}" alt="${b.nom}" style="width:100%;height:100%;object-fit:cover;"></div>
       </a>
       <div class="contenu">
-        <h3><a href="boutique.html?id=${b.id}">${b.nom}</a></h3>
+        <h3><a href="/${b.id}">${b.nom}</a></h3>
         <div class="quartier">${b.quartier}</div>
         <p class="desc">${b.description}</p>
         <p class="numero">${formaterNumero(b.whatsapp)}</p>
@@ -64,7 +64,7 @@ function creerCarteBoutique(b) {
 
 function creerCarteCategorie(c) {
   return `
-    <a class="cat-card" href="categorie.html?id=${c.id}">
+    <a class="cat-card" href="/categorie-${c.id}">
       <div class="icone">${c.icone}</div>
       <div class="nom">${c.nom}</div>
     </a>`;
